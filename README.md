@@ -98,7 +98,3 @@ You can also type a normal message to send it to all connected users.
 - The default server address is `127.0.0.1` on the client side.
 - The default port is `5000`.
 - To test multiple clients, run each client in a separate terminal window.
-
-## Author
-
-Developed as a Distributed Systems course project.
